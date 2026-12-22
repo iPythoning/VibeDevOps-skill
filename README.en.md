@@ -235,4 +235,4 @@ Or install manually — copy/symlink `skills/vibedevops` and `skills/flow` into 
 
 ## License
 
-MIT © [iPythoning](https://github.com/iPythoning)
+MIT with an additional No-Claude restriction. See [LICENSE](LICENSE). Versions published before this change remain available under the MIT License.

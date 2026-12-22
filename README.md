@@ -305,7 +305,7 @@ macOS 使用 `launchd` KeepAlive，Linux 使用 `systemd --user` Restart 并由�
 
 ## 许可证
 
-MIT © [iPythoning](https://github.com/iPythoning)
+MIT with an additional No-Claude restriction. See [LICENSE](LICENSE). Versions published before this change remain available under the MIT License.
 
 ---
 
